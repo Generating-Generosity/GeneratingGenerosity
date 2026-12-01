@@ -23,7 +23,7 @@ This page contains descriptions of the team members.
   
   <img align="left" src="assets/docs/foto_marlou.jpg" alt="Picture Marlou Ramaekers" width="300">
   
-  Marlou Ramaekers is a postdoctoral researcher at the Center for Philanthropic Studies, which is par of the sociology department of the Vrije Universiteit Amsterdam. She is currently doing research on how the proportion of income that is donated to charity differs between high income/wealth households and low income/wealth households. In doing so she also zooms in on the causes of these differences. In addition, she works on subjects such as volunteering and informal caring by researching which people engage in this way.
+  Marlou Ramaekers is a postdoctoral researcher at the Center for Philanthropic Studies, which is part of the sociology department of the Vrije Universiteit Amsterdam. She is currently doing research on how the proportion of income that is donated to charity differs between high income/wealth households and low income/wealth households. In doing so she also zooms in on the causes of these differences. In addition, she works on subjects such as volunteering and informal caring by researching which people engage in this way.
   
 </p>
 
