@@ -1,6 +1,6 @@
 ![Generating Generosity logo](assets/docs/logo_placeholder.jpg)
 
-Project description follows here 
+Project description follows here <br>
 
 project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. 
 
