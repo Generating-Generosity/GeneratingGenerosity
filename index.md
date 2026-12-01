@@ -1,6 +1,7 @@
 ![Generating Generosity logo](assets/docs/logo_placeholder.jpg)
 
-Project description follows here
+Project description follows here 
+
 project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. Project description project description project description. 
 
 ![Line graph of generosity by income decile](assets/docs/Linegraph_income.png)
